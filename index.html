@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wattsmith — Build your own power, honestly</title>
+<style>
+  :root { --ink:#1c1c1e; --sub:#6b6b70; --accent:#2f6b4a; --accent2:#c9682e;
+          --bg:#ffffff; --card:#f6f5f0; --border:#e5e3db; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:820px; margin:0 auto; padding:56px 22px 80px; }
+  .hero { text-align:center; padding-bottom:36px; border-bottom:1px solid var(--border); }
+  .logo { width:76px; height:76px; border-radius:18px; background:linear-gradient(135deg,var(--accent),var(--accent2));
+          display:inline-flex; align-items:center; justify-content:center; font-size:38px; margin-bottom:16px; }
+  h1 { font-size:2.3rem; margin:0 0 6px; }
+  .tagline { color:var(--sub); font-size:1.15rem; margin:0; }
+  h2 { font-size:1.25rem; margin:40px 0 12px; color:var(--accent); }
+  p, li { color:var(--ink); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:14px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; }
+  .card h3 { margin:0 0 6px; font-size:1.02rem; }
+  .card p { margin:0; color:var(--sub); font-size:.92rem; }
+  a { color:var(--accent); }
+  .contact { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; margin-top:22px; }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--sub); font-size:.85rem; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="logo">⚡</div>
+    <h1>Wattsmith</h1>
+    <p class="tagline">Build your own power — honestly.</p>
+  </div>
+
+  <h2>What is Wattsmith?</h2>
+  <p>Wattsmith teaches you to build real off-grid electricity from the ground up — starting with an
+  earth battery made from soil, then moving to solar, wind, micro-hydro, hand-crank, thermoelectric,
+  and more. Every build is broken into reusable modules, and every project shows its <em>real</em>
+  power output, energy per day, and what it can actually run. No hype — just honest numbers so you
+  always know what you're getting before you build.</p>
+
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><h3>Honest builds</h3><p>Earth battery, solar, wind, micro-hydro, thermoelectric and more — with real metrics.</p></div>
+    <div class="card"><h3>Reusable modules</h3><p>Source, regulator, storage, output — learn once, reuse everywhere.</p></div>
+    <div class="card"><h3>Parts &amp; shopping</h3><p>Full parts lists with buying links, a shopping list, and an inventory tracker.</p></div>
+    <div class="card"><h3>Learn library</h3><p>Electricity basics, components, soldering, and which tools to buy.</p></div>
+    <div class="card"><h3>On-device AI</h3><p>A private assistant that helps you build and troubleshoot — fully offline.</p></div>
+    <div class="card"><h3>Works offline</h3><p>No account, no signal, no tracking. Everything stays on your device.</p></div>
+  </div>
+
+  <h2>Support</h2>
+  <div class="contact">
+    <p>Need help, found a bug, or have a suggestion? We read every message.</p>
+    <p><strong>Email:</strong> <a href="mailto:TechBitsMix@gmail.com">TechBitsMix@gmail.com</a></p>
+    <p><strong>Privacy:</strong> <a href="privacy.html">Privacy Policy</a></p>
+  </div>
+
+  <footer>© 2026 TechBitsMix. All rights reserved.</footer>
+</div>
+</body>
+</html>
